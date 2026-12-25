@@ -27,21 +27,21 @@ Aplikasi ini memudahkan pengguna dalam mencari dan menjelajahi berbagai destinas
 
 ### Homepage
 
-<img src="./screenshots/homepage.webp" width="100%" alt="Homepage BrebselGO" />
+<img src="./screenshot/homepage.webp" width="100%" alt="Homepage BrebselGO" />
 
 ### Desktop View
 
-<img src="./screenshots/desktop.webp" width="100%" alt="Desktop View" />
+<img src="./screenshot/desktop.webp" width="100%" alt="Desktop View" />
 
 ### Mobile View
 
 <p align="center">
-  <img src="./screenshots/mobile.webp" width="65%" alt="Mobile View" />
+  <img src="./screenshot/mobile.webp" width="65%" alt="Mobile View" />
 </p>
 
 ### Tourism Destinations
 
-<img src="./screenshots/destinations.webp" width="100%" alt="Tourism Destinations" />
+<img src="./screenshot/destinations.webp" width="100%" alt="Tourism Destinations" />
 
 ## 🚀 Getting Started
 
