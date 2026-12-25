@@ -31,7 +31,7 @@ Aplikasi ini memudahkan pengguna dalam mencari dan menjelajahi berbagai destinas
 
 ### Desktop View
 
-<img src="./screenshot/desktop.webp" width="100%" alt="Desktop View" />
+<img src="./screenshot/dekstop.webp" width="100%" alt="Desktop View" />
 
 ### Mobile View
 
